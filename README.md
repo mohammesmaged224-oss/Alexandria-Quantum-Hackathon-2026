@@ -1,122 +1,112 @@
-# 💫 About Me
+# AQH 2026 – Quantum Simulation of Ethylene
 
-Hi! I'm **Mohamed Maged Mahdy**, a third-year Computer Science student at **Matrouh University**, building my career in **Data Analytics, Data Science, and Artificial Intelligence**.
+## Project Overview
 
-I have completed the **ITI Data Analysis Training** and I'm currently studying the **DEPI AI & Data Science track**. I work with Python, SQL, Power BI, and Tableau to clean, analyze, and visualize data and turn raw information into meaningful insights.
+AQH 2026 is a quantum-computing project focused on simulating the electronic structure and photo-induced excitation of ethylene (C₂H₄). The main target is to study the π → π* electronic transition using quantum algorithms and compare the calculated energies with classical or exact active-space references.
 
-I have a strong foundation in data structures, algorithms, and problem-solving through competitive programming. I'm also interested in **Machine Learning and Quantum Computing**, and I enjoy learning new technologies, building projects, and collaborating with others.
+The repository includes experiments for planar ethylene and a 90° twisted geometry, with different active-space sizes and Hamiltonian models.
 
-- 🎓 Computer Science Student — Matrouh University
-- 📊 Interested in Data Analytics, Data Science, and AI/ML
-- 🌱 Currently learning through the DEPI AI & Data Science track
-- 🧠 Interested in Quantum Computing
-- 🏆 Alexandria Quantum Hackathon 2026 — 3rd Place Overall
+## Project Objectives
 
-## 🌐 Socials
+- Model the electronic structure of ethylene.
+- Identify and study the π and π* molecular orbitals.
+- Reduce the molecular problem using active-space methods.
+- Estimate the ground-state energy using the Variational Quantum Eigensolver (VQE).
+- Investigate excited states and the π → π* transition using Quantum Subspace Expansion (QSE).
+- Explore alternative ansätze, PPP modeling, and selected noise-mitigation experiments.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammesmaged224-oss)
+## Methods Used
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-maged-mo224)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammesmaged224@gmail.com)
+- Hartree–Fock (HF) calculations for the molecular reference state.
+- Active-space models, including CAS(2,2) and CAS(2,4).
+- Second-quantized electronic Hamiltonians.
+- Jordan–Wigner fermion-to-qubit mapping.
+- VQE with UCCSD and hardware-efficient ansätze.
+- Exact active-space diagonalization for comparison.
+- Quantum Subspace Expansion (QSE) for low-lying excited-state analysis.
+- Pariser–Parr–Pople (PPP) semi-empirical modeling in dedicated notebooks.
+- Noise simulation and Zero-Noise Extrapolation (ZNE) experiments in selected notebooks.
 
-## 💻 Tech Stack
+## Repository Structure
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![PySCF](https://img.shields.io/badge/PySCF-Quantum_Chemistry-5B8DB8?style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4?style=for-the-badge&logo=php&logoColor=php)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?style=for-the-badge&logo=javascript&logoColor=javascript)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=windows-terminal)
-![C#](https://img.shields.io/badge/C%23-%23239120?style=for-the-badge&logo=csharp&logoColor=csharp)
-![C](https://img.shields.io/badge/C-%2300599C?style=for-the-badge&logo=c&logoColor=c)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=amazonaws)
-![Azure](https://img.shields.io/badge/Azure-%230072C6?style=for-the-badge&logo=microsoftazure&logoColor=microsoftazure)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4?style=for-the-badge&logo=googlecloud&logoColor=googlecloud)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=mysql)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405E?style=for-the-badge&logo=sqlite&logoColor=sqlite)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75?style=for-the-badge&logo=plotly&logoColor=plotly)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C?style=for-the-badge&logo=pytorch&logoColor=pytorch)
-![scikit-learn](https://img.shields.io/badge/scikit-learn-%23F7931E?style=for-the-badge&logo=scikitlearn&logoColor=scikitlearn)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff?style=for-the-badge&logo=matplotlib&logoColor=matplotlib)
-![MLflow](https://img.shields.io/badge/MLflow-%230194E2?style=for-the-badge&logo=mlflow&logoColor=mlflow)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00?style=for-the-badge&logo=tensorflow&logoColor=tensorflow)
-![GitLab](https://img.shields.io/badge/GitLab-%23181717?style=for-the-badge&logo=gitlab&logoColor=gitlab)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC?style=for-the-badge&logo=canva&logoColor=canva)
-![Adobe](https://img.shields.io/badge/Adobe-%23FF0000?style=for-the-badge&logo=adobe&logoColor=adobe)
-![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-%23EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=adobeacrobatreader)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-%239999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=adobeaftereffects)
-![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-%239999FF?style=for-the-badge&logo=adobeaudition&logoColor=adobeaudition)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833?style=for-the-badge&logo=anaconda&logoColor=anaconda)
-![OpenCV](https://img.shields.io/badge/OpenCV-%235C3EE8?style=for-the-badge&logo=opencv&logoColor=opencv)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B?style=for-the-badge&logo=streamlit&logoColor=streamlit)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=adobephotoshop)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed?style=for-the-badge&logo=docker&logoColor=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5?style=for-the-badge&logo=githubactions&logoColor=githubactions)
-![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139)
-## ⚛️ Quantum Computing
+### Main notebooks
 
-- Exploring quantum computing and quantum algorithms using **Qiskit**.
-- Working with **Qiskit Nature** and **PySCF** for molecular electronic-structure simulations.
-- Exploring molecular geometries, molecular orbitals, and active-space methods with `ActiveSpaceTransformer`.
-- Studying variational quantum algorithms, including **VQE** and **SSVQE**, and working with **UCC** ansätze and quantum-circuit visualization.
+| Notebook | Purpose |
+|---|---|
+| `VQE_2e_2o.ipynb` | Main ethylene workflow using a 2-electron, 2-orbital active space. |
+| `VQE_2e_2o_fixed.ipynb` | Revised version of the 2e/2o workflow. |
+| `VQE_2e_2o trail2.ipynb` | Additional 2e/2o experiment. |
+| `VQE_2e_2o_method_comparison.ipynb` | Comparison of methods and ansätze. |
+| `VQE_2e_2o trying other molc.ipynb` | Experimental notebook exploring another molecular setup. |
+| `VQE_2e_4o.ipynb` | Extended active-space workflow using 2 electrons and 4 orbitals. |
+| `VQE_2e_4o_fixed.ipynb` | Revised 2e/4o workflow. |
+| `VQE_2e_4o_fixed_v2.ipynb` | Further revision of the 2e/4o workflow. |
+| `vqe_2e_2o_twiseted.ipynb` | Twisted ethylene (90°) simulation with a 2e/2o active space. |
+| `vqe_2e_4o_twisted.ipynb` | Twisted ethylene simulation with a 2e/4o active space. |
+| `PPP_ethylene_setup.ipynb` | PPP Hamiltonian construction and exact reference calculations. |
+| `VQE_2e_2o_trial1_PPP.ipynb` | VQE experiment using the PPP model. |
+| `VQE_2e_2o_trial2_PPP.ipynb` | Additional PPP-based VQE experiment. |
+| `VQE_2e_2o_trial3_PPP twiested.ipynb` | PPP-based twisted-geometry experiment. |
 
-## 📚 Training & Development
+Some notebooks are alternative or experimental versions. They are included for development and comparison and are not necessarily intended to be executed in sequence.
 
-- **ITI** — Data Analysis Training (Completed)
-- **DEPI** — Artificial Intelligence & Data Science Track (Currently Learning)
-- **NTI** — Machine Learning Training
-- **ECPC** — Participant
-- Self-directed learning in Quantum Computing fundamentals
+### Molecular orbital data
 
-## 🚀 Projects
+The repository also includes molecular-orbital visualizations and volumetric cube files:
 
-### Import & Export Data Analysis Dashboard
-- Cleaned and prepared a Kaggle import/export dataset using Python and Pandas.
-- Performed exploratory data analysis and visualization to identify trends.
-- Built an interactive Tableau dashboard to communicate business insights.
+- `Ethylene_MO_7.png` and `Ethylene_MO_8.png`
+- `Ethylene_Twisted_90_HOMO.png` and `Ethylene_Twisted_90_LUMO.png`
+- `ethylene_MO7.cube` and `ethylene_MO8.cube`
+- `ethylene_twisted_HOMO.cube` and `ethylene_twisted_LUMO.cube`
 
-### Student Housing / Real Estate Listings Website
-- Developed the front-end for browsing student housing and apartment listings.
-- Built responsive page layouts using HTML and CSS.
+The cube files can be opened using compatible molecular visualization software.
 
-### Java OOP Academic Project
-- Designed and developed an academic application using Java and Object-Oriented Programming principles.
-- Implemented a graphical user interface (GUI).
+## Computational Workflow
 
-## 🏅 Competitive Programming
+1. Define the molecular geometry of ethylene.
+2. Perform classical molecular-orbital calculations where applicable.
+3. Select the active orbitals relevant to the π → π* transition.
+4. Construct the electronic Hamiltonian or PPP model Hamiltonian.
+5. Map the fermionic Hamiltonian to qubits using Jordan–Wigner transformation.
+6. Prepare a reference state and optimize the VQE ansatz.
+7. Compare VQE energies with exact active-space results.
+8. Apply QSE to investigate low-lying excited states.
+9. Explore twisted geometry, alternative models, noise, and error mitigation in the corresponding notebooks.
 
-- Participated in the Egyptian Collegiate Programming Contest (ECPC).
-- Practice problem-solving on Codeforces, focusing on data structures, algorithms, and logical thinking.
+## Requirements
 
-## 📊 GitHub Stats
+The notebooks use Python and may require the following packages:
 
-![](https://github-readme-stats.vercel.app/api?username=mohammesmaged224-oss&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+```bash
+pip install numpy scipy matplotlib jupyter
+pip install qiskit qiskit-nature pyscf
+```
 
-![](https://streak-stats.demolab.com/?user=mohammesmaged224-oss&theme=dark&hide_border=false)
+Some visualization or notebook-specific cells may require additional packages such as:
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammesmaged224-oss&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+```bash
+pip install pyvista trame pylatexenc
+```
 
-### ✍️ Random Dev Quote
+Package versions are not pinned in this repository. Compatible versions may be needed because Qiskit and Qiskit Nature APIs change over time.
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Running the Project
 
-### 🔝 Top Contributed Repo
+1. Download or clone the repository.
+2. Install the required dependencies.
+3. Launch Jupyter Lab:
 
-![](https://github-contributor-stats.vercel.app/api?username=mohammesmaged224-oss&limit=5&theme=dark&combine_all_yearly_contributions=true)
+   ```bash
+   jupyter lab
+   ```
 
----
+4. Open the notebook relevant to the experiment.
+5. Run its cells in order, from setup through the calculation and analysis sections.
 
-![](https://komarev.com/ghpvc/?username=mohammesmaged224-oss&icon=0&color=0)
+For an initial overview, start with `VQE_2e_2o.ipynb`.
+
+## Scope and Notes
+
+The repository contains implementations and experiments for molecular-orbital analysis, active-space modeling, VQE ground-state estimation, QSE excited-state investigation, PPP modeling, twisted ethylene, and selected noise-mitigation workflows.
+
+The presence of a method or task in a notebook does not necessarily mean that every experiment is complete or that all results have been fully benchmarked. Refer to the executed notebook outputs and the challenge specification (`Quantum simulation problem.pdf`) when evaluating individual results.
